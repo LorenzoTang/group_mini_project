@@ -1,0 +1,21 @@
+[Unit]
+Description=Campus Club Activity App (Ktor)
+Documentation=https://github.com/
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=campus
+Group=campus
+WorkingDirectory=/opt/campus-club-app
+EnvironmentFile=/etc/campus-club/app.env
+ExecStart=/opt/campus-club-app/bin/campus-club-app
+Restart=on-failure
+RestartSec=5
+SuccessExitStatus=143
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

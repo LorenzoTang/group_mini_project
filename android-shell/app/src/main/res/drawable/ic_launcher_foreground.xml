@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 图标：一张白色活动卡片 + 顶部橙色条 + 三个圆点 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,38h40a4,4 0 0 1 4,4v32a4,4 0 0 1 -4,4H34a4,4 0 0 1 -4,-4V42a4,4 0 0 1 4,-4z" />
+    <path
+        android:fillColor="#B4552D"
+        android:pathData="M34,38h40a4,4 0 0 1 4,4v6H30v-6a4,4 0 0 1 4,-4z" />
+    <path
+        android:fillColor="#16324A"
+        android:pathData="M42,58m-3,0a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#16324A"
+        android:pathData="M54,58m-3,0a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#16324A"
+        android:pathData="M42,68m-3,0a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+</vector>
